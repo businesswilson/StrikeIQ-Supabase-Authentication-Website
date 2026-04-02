@@ -1,0 +1,1 @@
+# StrikeIQ-Supabase-Authentication-Website
